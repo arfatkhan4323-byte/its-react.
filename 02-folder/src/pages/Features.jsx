@@ -1,7 +1,7 @@
 import React from "react";
 import "../App.css";
 
- function Features  ()   {
+function Features  ()   {
     return (
         <div style={{
   width: "100vw",
@@ -26,12 +26,10 @@ import "../App.css";
   </div>
 
 
-);      
+);
 
-    
-}
-
-
+};
 
 export default Features;
+
 

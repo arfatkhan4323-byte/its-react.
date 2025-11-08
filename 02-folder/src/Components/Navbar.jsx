@@ -20,6 +20,7 @@ const Navbar = () => {
         <li><Link to="/services">Services</Link></li>
         <li><Link to="/company">Company</Link></li>
         <li><Link to="/pricing">Pricing</Link></li>
+        
         <li><Link to="/contact">Contact Us</Link></li>
         <li>Customer Login</li>
       </ul>
